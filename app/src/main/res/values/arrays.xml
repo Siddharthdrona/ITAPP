@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cse_topics">
+        <item>Java</item>
+        <item>Python</item>
+        <item>Data Structures</item>
+        <item>Operating Systems</item>
+        <item>Networking</item>
+        <item>Database Management</item>
+    </string-array>
+    <string-array name="ece_topics">
+        <item>Digital Electronics</item>
+        <item>Microprocessors</item>
+        <item>VLSI</item>
+        <item>Communication Systems</item>
+        <item>Signals and Systems</item>
+        <item>Control Systems</item>
+    </string-array>
+    <string-array name="branches">
+        <item>CSE</item>
+        <item>ECE</item>
+    </string-array>
+</resources>
